@@ -1,5 +1,5 @@
 #!/bin/bash
-VER=1.22
+VER=1.23
 #--[ Info ]-----------------------------------------------------
 #
 # glFTPd Upgrader
@@ -178,7 +178,7 @@ changelog=$(printf "%s" "$json" | jq -r --arg tag "$release_tag" '
 ' | head -1)
 if [[ -z "$changelog" || "$changelog" == "null" ]]
 then
-    changelog="https://raw.githubusercontent.com/glftpd/glftpd/$release_tag/UPGRADING.txt"
+    changelog="https://raw.githubusercontent.com/glftpd/glftpd/$release_tag/glftpd-LNX_current/changelog"
 fi
 
 echo "${cyan}current version:${reset}   ${bold}${curversion:-unknown}${reset}"
@@ -279,7 +279,7 @@ echo "${cyan}changelog:${reset} $changelog"
 if command -v less >/dev/null
 then
 
-    curl -fsSL "$changelog" | ${PAGER:-less}
+    curl -fsSL "$changelog" 2>/dev/null | ${PAGER:-less}
 
 else
 

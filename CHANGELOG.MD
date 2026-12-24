@@ -7,6 +7,7 @@
 ### Fixes
 
 - tmdb.sh and tmdb-symlink-maker.sh have been fixed in regards to handling of non-existing genre, created N-A tags and N & A genre folders before instead of NA
+- update_gl.sh failed to show changelog
 
 ## 12.2 - 2026-11-21
 
