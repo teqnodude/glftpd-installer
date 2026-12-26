@@ -4,6 +4,8 @@
 
 ### Updated
 
+- Added original_language as fallback language in tmdb.tcl since spoken_languages in api sometimes remain empty
+
 ### Fixes
 
 - tmdb.sh and tmdb-symlink-maker.sh have been fixed in regards to handling of non-existing genre, created N-A tags and N & A genre folders before instead of NA
